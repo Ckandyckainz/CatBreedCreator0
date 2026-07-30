@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <style>
+            body{
+                padding: 0;
+                margin: 0;
+            }
+            #mcan{
+                padding: 0;
+                margin: 3%;
+                width: 4000px;
+                height: 1000px;
+            }
+            #prepcan{
+                display: none;
+                width: 0;
+                height: 0;
+            }
+            #familytreediv{
+                display: none;
+                padding: 0;
+                margin: 0;
+            }
+            #ccan{
+                padding: 0;
+                margin: 0;
+                width: 100%;
+                height: 100%;
+            }
+        </style>
+    </head>
+    <body>
+        <div id="createcatsdiv">
+            <button id="addcatbutton">Add Cat</button>
+            <button id="selectparentsbutton">Select Parents</button>
+            <button id="addkittenbutton">Add Kitten</button>
+            <canvas id="ccan"></canvas>
+        </div>
+        <div id="familytreediv">
+            <canvas id="mcan"></canvas>
+            <canvas id="prepcan"></canvas>
+            <hr>
+            <button id="savecatsbutton">Save Cats</button>
+            <hr>
+            <p>Load cats code:</p>
+            <input id="loadcatsinput">
+            <button id="loadcatsbutton">Load Cats</button>
+        </div>
+        <script src="code.js"></script>
+    </body>
+</html>
